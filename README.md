@@ -1,46 +1,58 @@
-# Welcome to your Lovable project
+# Yash Chitte | Portfolio
 
-## Project info
+A two-sided personal site: a clean **Professional** side and a loud **After hours** side with a playable DJ booth and a strength lab.
 
+- Professional: `/#/`
+- After hours: `/#/fun`
 
-Follow these steps:
+## What is on it
+
+**Professional**
+- Experience, projects, skills and education, with a category filter on projects
+- A small interactive demo of idempotent writes (send a record, replay it, watch the duplicate get skipped)
+- Count-up metrics, scroll-spy navigation, copy-to-clipboard contact
+
+**After hours**
+- A DJ booth built with the Web Audio API: two generative decks, crossfader, per-deck filters, jog-wheel scratching and 8 pads (keys `1`-`8`, `Q` and `P` for the decks). Sound only starts after you press the power button.
+- A photo of my Pioneer DDJ-FLX4 setup with tappable hotspots
+- A barbell plate loader, a 10 second rep-tapping game, and a 150 day LeetCode streak grid
+- Hype meter, sparkle cursor and a disco mode
+
+## Tech
+
+Vite, React, TypeScript, Tailwind CSS, shadcn/ui, framer-motion, lucide-react, react-router-dom (HashRouter).
+Fonts are bundled with Fontsource, so nothing is loaded from Google at runtime.
+
+## Run it
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm install
+npm run dev        # http://localhost:8080 (or the port Vite prints)
+npm run build      # production build in dist/
+npm run preview    # serve the build locally
 ```
 
-**Edit a file directly in GitHub**
+## Edit the content
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+| What | Where |
+| --- | --- |
+| Experience, projects, skills, education | `src/data/content.ts` |
+| Email, links, Instagram, DJ gear, genres, lift PRs | `src/data/personal.ts` |
+| DJ audio engine | `src/lib/djEngine.ts` |
+| Professional page | `src/pages/Professional.tsx`, `src/components/pro/` |
+| After hours page | `src/pages/Fun.tsx`, `src/components/fun/` |
 
-**Use GitHub Codespaces**
+`genres` and `prs` in `personal.ts` are empty on purpose. Add real values and those sections appear.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Deploy
 
-## What technologies are used for this project?
+It is a static site, so any static host works.
 
-This project is built with:
+- Vercel or Netlify: build command `npm run build`, output directory `dist`
+- GitHub Pages: build with `npx vite build --base ./` and publish `dist/`
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Routing uses the URL hash, so no rewrite rules are needed.
 
+## Contact
 
+[LinkedIn](https://www.linkedin.com/in/yash-chitte/) · [GitHub](https://github.com/Yash-2982) · yashchitte29@gmail.com
