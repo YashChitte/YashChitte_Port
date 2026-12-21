@@ -14,8 +14,15 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Space Grotesk', 'system-ui', 'sans-serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
+        pro: ['"Schibsted Grotesk Variable"', 'Helvetica Neue', 'Arial', 'sans-serif'],
+        fun: ['"Unbounded Variable"', 'Arial Black', 'sans-serif'],
+        funbody: ['"Bricolage Grotesque Variable"', 'Helvetica Neue', 'Arial', 'sans-serif'],
+        mono: ['"JetBrains Mono Variable"', 'Menlo', 'monospace'],
+        neon: ['Monoton', 'Arial Black', 'sans-serif'],
+        sign: ['Bungee', 'Arial Black', 'sans-serif'],
+        lcd: ['VT323', 'Menlo', 'monospace'],
+        poster: ['Anton', 'Impact', 'sans-serif'],
+        marker: ['"Permanent Marker"', 'Comic Sans MS', 'cursive'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -50,6 +57,16 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        t: {
+          bg: "hsl(var(--t-bg))",
+          surface: "hsl(var(--t-surface))",
+          ink: "hsl(var(--t-ink))",
+          muted: "hsl(var(--t-muted))",
+          line: "hsl(var(--t-line))",
+          a: "hsl(var(--t-a))",
+          b: "hsl(var(--t-b))",
+          c: "hsl(var(--t-c))",
         },
         glow: {
           primary: "hsl(var(--glow-primary))",
